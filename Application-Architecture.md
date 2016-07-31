@@ -1,5 +1,6 @@
 ![](http://www.tutorialspoint.com/codeigniter/images/architecture_codeigniter.jpg)
 
+
 * 이 그림에서 보여지는 것 처럼, CI에 요청이 올 때마다 index.php 페이지로 첫 번째로 간다.
 * 두 번째 단계로, Routing는 요청을 3번의 캐싱으로 보낼 것인지, 4번의 security로 보낼 것인지 결정한다.
 * 만약 요청 페이지가 이미 캐싱되어 있다면, Routing은 요청을 3번으로 보내고 응답은 유저에게 갈 것이다.
