@@ -165,5 +165,25 @@ $autoload['model'] = array();
 위 보여지는 것 처럼, 시스템이 초기화 할 때 자동으로 불러들여질 모델의 이름을 배열에 전달한다. 그리고 어플리케이션 도처에서 접근 된다.
 
 ## Helpers
-이름에서 보여지듯 이는 시스템의 빌드를 돕는다. 다른 기능들을 돕기 위해 작은 함수들로 나누어진다. 아래 테이블에 놓인 많은 헬퍼들이 CodeIgniter에서 사용할 수 있다. 자신의 헬퍼들을 생성할 수 있다.
+이름에서 보여지듯 이는 시스템의 빌드를 돕는다. 다른 기능들을 돕기 위해 작은 함수들로 나누어진다. 아래 테이블에 놓인 많은 헬퍼들이 CodeIgniter에서 사용할 수 있다. 자신의 헬퍼들을 생성할 수 있다. 헬퍼들은 전형적으로 system/helpers나 application/helpers 디렉토리에 저장된다. 커스텀 헬퍼는 application/helpers 디렉토리에 저장되고 시스템 헬퍼는 system/helpers 디렉토리에 저장된다. CodeIgniter 는 우선 application/helpers 디렉토리를 보고 존재하지 않으면 대신에 system/helpers/ 디렉토리를 찾아본다. 각각의 헬퍼는 사용하기 전에 로드되어야 한다.
+* Array Helper : 배열의 자동을 돕는 함수들을 포함한다.
+* CAPTCHA Helper : CAPTCHA 이미지를 생성하는 것을 돕는 함수들을 포함한다.
+* Cookie Helper : 쿠키 관련 일을 돕는다.
+* Date Helper : 날짜 관련 일을 돕는다.
+* Directory Helper : 디렉토리 관련 일을 돕는다.
+* Download Helper : 데스크톱에 데이터를 다운로드 할 수 있게한다.
+* Email Helper : 이메일의 작동을 돕는 함수를 제공한다. 좀 더 탄탄한 이메일 솔루션을 위해 CodeIgniter의 email 클래스를 보자.
+* File Helper : 파일 관련.
+* HTML Helper : HTML 관련.
+* Inflector Helper : 단어를 복수형, 단수형, 낙타형 등등으로 바꾸는 것을 허락한다.
+* Language Helper : 언어 관련
+* Number Helper : 숫자 데이터 관련
+* Path Helper : 서버 상의 파일 경로 관련 일을 가능하게 한다.
+* Security Helper : 보안 관련
+* Smiley Helper : 이모티콘 관련.
+* String Helper : 문자열 관련
+* Text Helper : 텍스트 관련.
+* Typography Helper : 텍스트의 형태 관련
+* URL Helper : URL 관련.
+* XML Helper : XML 데이터 관련.
 
