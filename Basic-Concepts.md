@@ -50,3 +50,59 @@ http://www.your-domain.com/index.php/test/hello
 첫 번째 URI를 브라우저로 방문한 후에 아래의 그림과 같은 출력을 얻을 수 있다. 보이는 것 처럼 URI에 메소드 이름을 전달하지 않았지만 index 메소드의 출력을 얻을 수 있다. URI에 단지 컨트롤러의 이름만을 사용했다. 이러한 상황에서 CodeIgniter는 기본 메소드인 index를 호출한다.
 
 ![](http://www.tutorialspoint.com/codeigniter/images/index_output.jpg)
+
+두 번째 URI를 브라우저를 통해 방문해보면, 위 그림에 보여지는 것과 같은 출력을 얻을 수 있다. 여기서 URI에 메소드의 이름을 컨트롤러의 이름 뒤에 전달했다. 메소드의 이름이 index인 것으로 동일한 출력을 얻을 수 있다.
+
+세 번째 URI를 보면, 아래 그림과 같은 결과를 얻을 수 있다. 보이듯 hello를 컨트롤러 test 뒤에 메소드 이름으로 전달했기 때문에 hello 메소드의 출력을 얻을 수 있다.
+
+![](http://www.tutorialspoint.com/codeigniter/images/hello_output.jpg)
+
+기억할 점.
+
+* 컨트롤러 클래스 이름은 대문자로 시작해야 한다.
+* 컨트롤러는 소문자로 호출되어야 한다.
+* 부모 클래스의 메소드와 같은 이름을 쓰면 안된다. 부모 클래스의 함수를 대체한다.
+
+## Views
+이 것은 컨트롤러에 의해 호출되어지는 복잡하거나 간단한 웹페이지가 될 수 있다. 웹페이지는 header, footer, sidebar 기타 등등을 포함한다. 뷰는 직접적으로 호출할 수 없다. 간단한 뷰를 생성해보자. application/views 폴더 밑에 test.php 파일을 생성ㅎ자ㅏ. 그리고 아래의 코드를 넣어보자.
+```
+<!DOCTYPE html> 
+<html lang = "en"> 
+   <head> 
+      <meta charset = "utf-8"> 
+      <title>CodeIgniter View Example</title> 
+   </head>
+	
+   <body> 
+      CodeIgniter View Example 
+   </body>
+</html>
+```
+application/controllers/test.php 의 코드를 아래와 같이 바꿔보자.
+## Loading the View
+뷰는 아래의 문법에 의해 불려질 수 있다. 
+```
+$this->load->view('name');
+```
+name 이 랜더링될 뷰 파일이다. 몇몇의 디렉토리에 뷰 파일을 저장할 계획이라면 아래의 문법을 사용하면 된다.
+```
+$this->load->view('directory-name/name');
+```
+.php보다 다른 것이 사용되지 않았다면 php 확장자를 명시하지 않아도 된다. 
+index() 메소드는  view() 메소드를 호출하고 application/views/test.php 아래에 test.php에 html 코딩을 저장해 놓았기 때문에 test를 인자로 전달한다.
+```
+<?php 
+   class Test extends CI_Controller { 
+	
+      public function index() { 
+         $this->load->view('test'); 
+      } 
+   } 
+?>
+```
+![](http://www.tutorialspoint.com/codeigniter/images/test_output.jpg)
+
+아래 flowchart는 어떻게 모든 것이 작동하는지를 설명한다.
+
+![](http://www.tutorialspoint.com/codeigniter/images/flow_charts.jpg)
+
