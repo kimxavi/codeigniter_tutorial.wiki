@@ -214,9 +214,6 @@ your-domain.com/class/method/id/
 ## Customize Routing Rules
 그 것 모두를 다룰 수 있는 특정 파일이 있다. 파일은 application/config/routes.php에 위치한다. 라우팅 룰을 커스터마이징 할 수 있는 $route 라는 배열을 찾을 수 있을 것이다. $route의 key는 무엇을 라우트하고 값을 어디에 라우팅할지를 결정한다. 세가지 예약된 라우트가 있다.
 
-1. $route['default_controller']
-* 만약 URI가 데이터를 포함하지 않는다면 사람들이 root URL을 불러들이는 상황일 것이다. 이 라우트는 로드되어야하는 컨트롤러 클래스를 나타낸다. 기본 라우트를 가지는 것이 좋다. 그렇지 않으면 404 페이지가 나타날 것이다. 웹사이트의 home을 설정하면 기본적으로 로드될 것이다.
-2. $route['404_override']
-* 만약 요청 컨트롤러가 찾아지지 않을 때 로드해야할 클래스를 나타낸다. 기본 404 에러페이지를 덮어쓸 것이다. show_404() 함수에 영향을 끼치진 않았지만, 기본적인 application/views/errors/error_404.php에 있는 error_404.php 이 로딩될 것이다.
-3. $route['translate_uri_dashes']
-* 
+1. $route['default_controller'] : 만약 URI가 데이터를 포함하지 않는다면 사람들이 root URL을 불러들이는 상황일 것이다. 이 라우트는 로드되어야하는 컨트롤러 클래스를 나타낸다. 기본 라우트를 가지는 것이 좋다. 그렇지 않으면 404 페이지가 나타날 것이다. 웹사이트의 home을 설정하면 기본적으로 로드될 것이다.
+2. $route['404_override'] : 만약 요청 컨트롤러가 찾아지지 않을 때 로드해야할 클래스를 나타낸다. 기본 404 에러페이지를 덮어쓸 것이다. show_404() 함수에 영향을 끼치진 않았지만, 기본적인 application/views/errors/error_404.php에 있는 error_404.php 이 로딩될 것이다.
+3. $route['translate_uri_dashes'] : 
