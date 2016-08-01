@@ -47,3 +47,6 @@ http://www.your-domain.com/index.php/test
 http://www.your-domain.com/index.php/test/index
 http://www.your-domain.com/index.php/test/hello
 ```
+첫 번째 URI를 브라우저로 방문한 후에 아래의 그림과 같은 출력을 얻을 수 있다. 보이는 것 처럼 URI에 메소드 이름을 전달하지 않았지만 index 메소드의 출력을 얻을 수 있다. URI에 단지 컨트롤러의 이름만을 사용했다. 이러한 상황에서 CodeIgniter는 기본 메소드인 index를 호출한다.
+
+![](http://www.tutorialspoint.com/codeigniter/images/index_output.jpg)
