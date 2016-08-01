@@ -106,3 +106,42 @@ index() 메소드는  view() 메소드를 호출하고 application/views/test.ph
 
 ![](http://www.tutorialspoint.com/codeigniter/images/flow_charts.jpg)
 
+## Models
+모델 클래스들은 데이터베이스의 정보들과 함께 작동하도록 디자인되어졌다. 예를 들어, CodeIgniter 를 사용해서 유저들을 어플리케이션에서 관리하면 유저의 데이터를 삽입,삭제,갱신,검색하는 모델 클래스를 가져야 한다. 
+## Creating Model Class
+모델 클래스들은 application/models 디렉토리에 저장되어진다. 아래 코드는 어떻게 모델 클래스를 만드는지 보여준다.
+```
+<?php 
+   Class Model_name extends CI_Model { 
+	
+      Public function __construct() { 
+         parent::__construct(); 
+      } 
+   } 
+?> 
+```
+Model_name 은 모델 클래스의 이름이다. 각각의 모델 클래스는 CodeIgniter의 CI_Model 클래스를 상속받아야 한다. 모델 클래스의 첫 번째 문자는 대문자여야 한다. 아래는 유저의 모델 클래스이다.
+```
+<?php 
+   Class User_model extends CI_Model {
+	
+      Public function __construct() { 
+         parent::__construct(); 
+      } 
+		
+   } 
+?>
+```
+
+위 모델 클래스는 User_model.php로 저장되야 한다. 클래스 이름과 파일 이름은 반드시 같아야 한다.
+
+### Loading Model
+모델은 컨트롤러에서 호출될 수 있다. 아래 코드는 어떠한 모델을 불러들이는데 쓸 수 잇다.
+```
+$this->load->model('model_name');
+```
+model_name 에 불러들일 모델의 이름을 넣어준다. 모델이 불러진 다음에 간단하게 이것의 메소드를 호출한다.
+```
+$this->model_name->method();
+```
+## Auto-loading Models
