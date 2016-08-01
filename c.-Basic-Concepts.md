@@ -216,4 +216,11 @@ your-domain.com/class/method/id/
 
 1. $route['default_controller'] : 만약 URI가 데이터를 포함하지 않는다면 사람들이 root URL을 불러들이는 상황일 것이다. 이 라우트는 로드되어야하는 컨트롤러 클래스를 나타낸다. 기본 라우트를 가지는 것이 좋다. 그렇지 않으면 404 페이지가 나타날 것이다. 웹사이트의 home을 설정하면 기본적으로 로드될 것이다.
 2. $route['404_override'] : 만약 요청 컨트롤러가 찾아지지 않을 때 로드해야할 클래스를 나타낸다. 기본 404 에러페이지를 덮어쓸 것이다. show_404() 함수에 영향을 끼치진 않았지만, 기본적인 application/views/errors/error_404.php에 있는 error_404.php 이 로딩될 것이다.
-3. $route['translate_uri_dashes'] : 
+3. $route['translate_uri_dashes'] : 이 옵션은 자동적으로 -를 _로 컨트롤러와 메소드 URI 부분에서 대체한다. 만약 그렇게 하면 추가적인 라우트 엔트리를 저장한다. 이 것은 필수적이다. 왜냐하면 -는 유효한 클래스나 메소드 이름의 문자가 아니고 이것을 쓰면 심각한 에러를 유발할 수 있기 때문이다.
+
+라우트는 wildcards나 regular expressions를 씀으로써 커스터마이징 될 수 있다. 그러나 그러한 라우팅 룰은 예약된 룰 다음에 와야 한다는 것을 염두에 두어야 한다.
+
+## Wildcards
+두개의 wildcard 문자들을 사용할 수 있다.
+* (:num)
+* (:any) 
