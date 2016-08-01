@@ -191,3 +191,27 @@ $autoload['model'] = array();
 * URL Helper : URL 관련.
 * XML Helper : XML 데이터 관련.
 
+## Loading a Helper
+헬퍼는 아래 보여지는 것 같이 로드되어진다.
+```
+$this->load->helper('name');
+```
+'name'는 헬퍼의 이름이다.  예를 들어 URL 헬퍼를 로드하도록 하면
+```
+$this->load->helper('url');
+```
+# Routing
+CodeIgniter는 쉽게 re-route URL 할수 있는 유저 친화적인 URI 라우팅 시스템을 가진다. 전형적으로 URL과 이에 부합하는 컨트롤러 클래스/메소드는 one-to-one 의 관계이다. URI의 부분은 일반적으로 아래 패턴이다.
+```
+your-domain.com/class/method/id/
+```
+1. 첫 번째 부분은 불러야할 컨트롤러 클래스를 나타낸다.
+2. 두 번째 부분은 클래스 호출될 함수, 메소드를 나타낸다.
+3. 세 번째와 다른 추가되는 부분은 컨트롤러에 전달할 ID와 변수들을 나타낸다.
+
+기본 라우팅 메카니즘을 바꾸고 싶다면 CodeIgniter는 자신만의 라우팅 룰을 설정할 수 있는 기능을 제공한다.
+
+## Customize Routing Rules
+그 것 모두를 다룰 수 있는 특정 파일이 있다. 파일은 application/config/routes.php에 위치한다. 라우팅 룰을 커스터마이징 할 수 있는 $route 라는 배열을 찾을 수 있을 것이다. $route의 key는 무엇을 라우트하고 값을 어디에 라우팅할지를 결정한다. 세가지 예약된 라우트가 있다.
+1. $route['default_controller']
+* ㅁ
