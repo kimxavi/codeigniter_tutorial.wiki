@@ -213,5 +213,7 @@ your-domain.com/class/method/id/
 
 ## Customize Routing Rules
 그 것 모두를 다룰 수 있는 특정 파일이 있다. 파일은 application/config/routes.php에 위치한다. 라우팅 룰을 커스터마이징 할 수 있는 $route 라는 배열을 찾을 수 있을 것이다. $route의 key는 무엇을 라우트하고 값을 어디에 라우팅할지를 결정한다. 세가지 예약된 라우트가 있다.
+
 1. $route['default_controller']
+
 * ㅁ
