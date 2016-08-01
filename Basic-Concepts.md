@@ -14,3 +14,36 @@
    } 
 ?>
 ```
+Test 클래스는 CI_Controller라 불리는 내장된 클래스를 상속받는다. 이 클래스는 자신의 Controller 클래스를 만들고 싶을 때마다 상속되어진다.
+
+## Calling a Controller
+위의 컨트롤러는 아래와 같이 URI 에 의해 호출되어진다.
+```
+http://www.your-domain.com/index.php/test
+```
+위의 URI index.php뒤에 단어 test에 주의하자. 이 것은 컨트롤러의 클래스를 명시한다. Test 컨트롤러의 이름을 받음으로써 index.php 뒤에 test를 적을 수 있다. 클래스 이름은 대문자로 시작하지만 URI를 통해서 컨트롤러를 호출할 때엔 소문자로 적는다. 컨트롤러를 호출하는 일반적인 문법은 아래와 같다.
+```
+http://www.your-domain.com/index.php/controller/method-name
+```
+## Creating & Calling Constructor Method
+위의 메소드를 수정해서 다른 hello 라는 메소드를 만들어보자.
+```
+<?php 
+   class Test extends CI_Controller {  
+	
+      public function index() { 
+         echo "This is default function."; 
+      } 
+  
+      public function hello() { 
+         echo "This is hello function."; 
+      } 
+   } 
+?>
+```
+위의 컨트롤러를 세가지 방법으로 실행할 수 있다.
+```
+http://www.your-domain.com/index.php/test
+http://www.your-domain.com/index.php/test/index
+http://www.your-domain.com/index.php/test/hello
+```
