@@ -106,6 +106,10 @@ index() 메소드는  view() 메소드를 호출하고 application/views/test.ph
 
 ![](http://www.tutorialspoint.com/codeigniter/images/flow_charts.jpg)
 
+1. 위 URI는 먼저 CodeIgniter 폴더에 index.php 파일을 호출한다.
+2. index.php 파일은 application/controllers/Test.php 클래스를 호출한다. 메소드 이름은 URI에 전달되지 않았기 때문에 기본 index() 메소드가 간접적으로 호출되어진다.
+3. $this->load->view('test') 는 applications/views/test.php 뷰 파일을 렌더링하고 출력한다.
+
 ## Models
 모델 클래스들은 데이터베이스의 정보들과 함께 작동하도록 디자인되어졌다. 예를 들어, CodeIgniter 를 사용해서 유저들을 어플리케이션에서 관리하면 유저의 데이터를 삽입,삭제,갱신,검색하는 모델 클래스를 가져야 한다. 
 ## Creating Model Class
