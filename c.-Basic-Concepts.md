@@ -222,5 +222,21 @@ your-domain.com/class/method/id/
 
 ## Wildcards
 두개의 wildcard 문자들을 사용할 수 있다.
-* (:num)
-* (:any) 
+* (:num) : 숫자로만 구성된 세그먼트와 일치합니다.
+* (:any) : 모든 문자와 일치합니다.
+### 예시
+```
+$route['product/:num']='catalog/product_lookup';
+```
+라우팅 설정에서 배열의 키는 호출될 URI 를 나타내며, 배열의 값은 매핑될 도착지(실제로 사용자에게 보여질 URI)를 나타냅니다.
+
+위 예제에서 요청되는 URL 의 첫번째 새그먼트가 "product"이고 두번째 새그먼트가 숫자 가 됩니다. 이런 URL 요청이 들어오면 자동으로 catalog 클래스의 product_lookup 함수가 호출됩니다.
+
+## Regular Expressions
+와일드카드 처럼 정규 표현식을 $rout 배열 key 부분에 쓸 수 있다. 만약 어떠한 URI가 정규표현식에 부합하면, 이것은 $route 배열에 세팅된 값에 라우트되어질 것이다.
+### 예시
+```
+$route['products/([a-z]+)/(\d+)']='$1/id_$2';
+```
+위 예제에서는, products/shirts/123 같은 경로가 shirts 컨트롤러의 id_123 함수로 매핑될 것입니다.
+또한,와일드 카드 및 정규표현식경로를 섞어 쓸수있습니다.
