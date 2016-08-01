@@ -145,3 +145,25 @@ model_name 에 불러들일 모델의 이름을 넣어준다. 모델이 불러�
 $this->model_name->method();
 ```
 ## Auto-loading Models
+어플리케이션 도처에 몇몇의 모델 클래스들을 원하는 상황이 있을 수 있다. 이러한 상황에서 만약 autoload를 사용한다면 더 좋다.
+```
+/*
+| ---------------------------------------------------------------
+|  Auto-Load Models
+| ---------------------------------------------------------------
+| Prototype:
+|
+|   $autoload['model'] = array('first_model', 'second_model');
+|
+| You can also supply an alternative model name to be assigned
+| in the controller:
+|  
+|   $autoload['model'] = array('first_model' => 'first');
+*/
+$autoload['model'] = array();
+```
+위 보여지는 것 처럼, 시스템이 초기화 할 때 자동으로 불러들여질 모델의 이름을 배열에 전달한다. 그리고 어플리케이션 도처에서 접근 된다.
+
+## Helpers
+이름에서 보여지듯 이는 시스템의 빌드를 돕는다. 다른 기능들을 돕기 위해 작은 함수들로 나누어진다. 아래 테이블에 놓인 많은 헬퍼들이 CodeIgniter에서 사용할 수 있다. 자신의 헬퍼들을 생성할 수 있다.
+
