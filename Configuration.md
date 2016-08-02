@@ -89,7 +89,7 @@ $autoload['helper'] = array('url', 'file');
 ```
 $autoload['language'] = array('lang1', 'lang2');
 ```
-* Models 
+* Models : 모델 파일들.
 ```
 $autoload['model'] = array('first_model', 'second_model');
 ```
