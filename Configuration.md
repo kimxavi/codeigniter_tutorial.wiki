@@ -82,11 +82,10 @@ $autoload['drivers'] = array('cache');
 ```
 $autoload['helper'] = array('url', 'file');
 ```
-* Custom config files
+* Custom config files : 이러한 파일은 사용자 정의 설정 파일을 만든 경우에만 사용하기위한 것입니다. 그렇지 않으면 비워 둡니다.
 ```
-$autoload['language'] = array('lang1', 'lang2');
 ```
-* Language files : 
+* Language files : 파일의 _lang 부분은 포함되지 않는다는 것을 염두에 두자. 예를 들어 codeigniter_lang.php 는 배열에서 array('codeigniter');로 참조될 것이다
 ```
 $autoload['language'] = array('lang1', 'lang2');
 ```
