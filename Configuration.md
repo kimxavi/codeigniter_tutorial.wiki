@@ -68,3 +68,29 @@ $active_group = ‘default’; //This will set the default environment
 
 $active_group = ‘test’; //This will set the test environment
 ```
+### Autoload Configuration
+기본적으로 이 파일은 시스템이 로드해야할 것을 명시한다. 프레임워크를 가능하면 가볍게 유지하기 위해서, 절대적으로 적은 자원만이 기본적으로 로드된다. 로컬 레벨에서 반복적으로 불러들이는 것 보다 자주 사용되는 시스템을 autoload 해야한다. 아래는 자동적으로 로드해야할 것 들이다.
+* Libraries : auto load 해야할 라이브러리의 리스트. CodeIgniter에 의해 자동 로드될 라이브러리의 리스트를 아래와 같이 배열로 제공한다. 예를 들어, 데이터베이스, 이메일, 세션 라이브러리를 자동 로드한다.
+```
+$autoload['libraries'] = array('database', 'email', 'session');
+```
+* Drivers : system/libraries/ 나 application/libraries/ 에 클래스들이 위치한다. CI_Driver_Library 클래스를 상속받은 서브디렉토리에도 존재한다. 다양하게 교체할수 있는 드라이버 옵션을 제공한다. 아래는 예시이다.
+```
+$autoload['drivers'] = array('cache');
+```
+* Helper files : 자동 로드해야할 헬퍼 파일들 리스트. 
+```
+$autoload['helper'] = array('url', 'file');
+```
+* Custom config files
+```
+$autoload['language'] = array('lang1', 'lang2');
+```
+* Language files : 
+```
+$autoload['language'] = array('lang1', 'lang2');
+```
+* Models 
+```
+$autoload['model'] = array('first_model', 'second_model');
+```
